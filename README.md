@@ -1,4 +1,4 @@
-## Hi, I'm Mikhail!
+## Backend engineer | Python
 
 ---
 
@@ -15,3 +15,11 @@ I build reliable, scalable server-side systems and APIs that power modern applic
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white&style=flat)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=flat)
 ![Insomnia](https://img.shields.io/badge/Insomnia-5849be?logo=Insomnia&logoColor=white)
+
+---
+
+
+| Backend | Infrastructure |
+|---------|---------------|
+| Python · Django · FastAPI | Docker · Kubernetes · Linux |
+| Async and event-driven services | CI/CD · observability |
