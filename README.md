@@ -1,11 +1,5 @@
 ## Backend engineer | Python
 
----
-
-I build reliable, scalable server-side systems and APIs that power modern applications. With a strong focus on clean architecture and performance optimization, I transform complex business requirements into clean, efficient code.
-
----
-
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=flat)
 ![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white&style=flat)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white&style=flat)
@@ -18,8 +12,23 @@ I build reliable, scalable server-side systems and APIs that power modern applic
 
 ---
 
-
 | Backend | Infrastructure |
 |---------|---------------|
 | Python · Django · FastAPI | Docker · Kubernetes · Linux |
 | Async and event-driven services | CI/CD · observability |
+
+---
+
+### Tech stack
+- **Languages:** Python · SQL
+- **Backend:** Django/DRF · FastAPI · Litestar · ASGI · Django Channels · Celery · REST · WebSocket
+- **Async & queues:** asyncio · Redis · Kafka
+- **Data:** PostgreSQL · ClickHouse · Redis
+- **Infra:** Docker · Docker Swarm · Github Actions · Linux · MinIO/S3
+- **AI tooling:** LLM · RAG · MCP · prompt engineering
+
+---
+
+### Currently exploring
+
+Agentic coding · Temporal workflows
